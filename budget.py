@@ -37,3 +37,26 @@ def afficher_operations():
         for ligne in lignes:
             print(ligne[0], "|", ligne[1], "|", ligne[2], "|", ligne[3], "|", ligne[4])
 
+while True:
+    print()
+    print("1 - Ajouter une opération")
+    print("2 - Afficher les opérations")
+    print("3 - Quitter")
+    choix = input("Ton choix : ").strip()
+
+    if choix == "1":
+        date = input("Date (AAAA-MM-JJ) : ").strip()
+        categorie = input("Catégorie : ").strip()
+        montant = float(input("Montant : "))
+        type_op = input("Type (depense ou revenu) : ").strip().lower()
+        ajouter_operation(date, categorie, montant, type_op)
+    elif choix == "2":
+        afficher_operations()
+    elif choix == "3":
+        print("À bientôt !")
+        break
+    else:
+        print("Choix invalide.")            
+
+
+
